@@ -1122,5 +1122,27 @@
   requestAnimationFrame(frame);
 })();
 </script>
+<script>
+/* Invisible visitor counter — no UI, silent on failure */
+(function(){
+  function ping(url){ try { fetch(url, {keepalive:true}).catch(function(){}); } catch(e){} }
+  ping("https://api.counterapi.dev/v1/lab8-studio/visits/up");
+  try {
+    if (!localStorage.getItem("lab8_visited")){
+      localStorage.setItem("lab8_visited", "1");
+      ping("https://api.counterapi.dev/v1/lab8-studio/unique/up");
+    }
+  } catch(e){}
+  try {
+    fetch("https://ipapi.co/json/")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var cc = d && d.country_code ? String(d.country_code).toLowerCase() : "";
+        if (/^[a-z]{2}$/.test(cc)) ping("https://api.counterapi.dev/v1/lab8-studio/country-" + cc + "/up");
+      })
+      .catch(function(){});
+  } catch(e){}
+})();
+</script>
 </body>
 </html>
