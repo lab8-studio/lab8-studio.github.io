@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="مؤسسة أشرف خليل للمقاولات والتوريدات العامة — تنفيذ الأعمال الكهربائية للشقق السكنية والمحلات والمباني الإدارية واللاندسكيب في جميع أنحاء مصر." />
+<link rel="icon" href="data:," />
+<title>مؤسسة أشرف خليل | تنفيذ الأعمال الكهربائية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0b2239;
+    --navy-2:#102e4c;
+    --navy-3:#163a5e;
+    --gold:#c9a24b;
+    --gold-2:#e3c478;
+    --ink:#f4f1e8;
+    --muted:#b9c6d4;
+    --card:#122f4d;
+    --line:rgba(201,162,75,.35);
+    --wa:#25d366;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Cairo",system-ui,sans-serif;
+    background:var(--navy);
+    color:var(--ink);
+    line-height:1.75;
+    padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  }
+  @media(min-width:860px){ body{padding-bottom:0} }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,34,57,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand img{width:52px;height:52px;object-fit:cover;border-radius:12px;background:#fff;flex:none}
+  .brand b{font-size:1.05rem;font-weight:900;line-height:1.3;display:block}
+  .brand span{font-size:.78rem;color:var(--gold-2);display:block;line-height:1.3}
+  .top-actions{margin-inline-start:auto;display:flex;gap:10px;flex:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:10px 22px;border-radius:12px;
+    font-weight:800;font-size:1rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .15s ease,background .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-wa{background:var(--wa);color:#062b16}
+  .btn-wa:hover{background:#2fe07a}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#241a04}
+  .btn-gold:hover{filter:brightness(1.07)}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--gold)}
+  .top-actions .btn{min-height:44px;padding:8px 18px;font-size:.95rem}
+  @media(max-width:640px){ .top-actions .btn-ghost{display:none} .brand b+span{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(700px 420px at 85% -10%,rgba(201,162,75,.22),transparent 60%),
+      radial-gradient(600px 500px at 0% 110%,rgba(22,58,94,.9),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-in{
+    position:relative;display:grid;gap:36px;align-items:center;
+    padding:52px 0 60px;
+  }
+  @media(min-width:960px){ .hero-in{grid-template-columns:1.05fr .95fr;padding:76px 0 88px} }
+  .hero-logo{
+    width:150px;height:150px;object-fit:cover;border-radius:22px;background:#fff;
+    box-shadow:0 18px 44px rgba(0,0,0,.45);margin-bottom:22px;
+  }
+  @media(max-width:640px){ .hero-logo{width:118px;height:118px} }
+  h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:900;line-height:1.35;margin:0 0 14px}
+  h1 .gold{color:var(--gold-2)}
+  .hero p.lead{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);margin:0 0 28px;max-width:34em}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-ctas .btn{min-height:56px;padding:12px 28px;font-size:1.08rem;border-radius:14px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:var(--muted);font-weight:700;font-size:.98rem}
+  .hero-points li{list-style:none;display:flex;align-items:center;gap:8px}
+  .hero-points{padding:0}
+  .hero-points svg{width:19px;height:19px;color:var(--gold);flex:none}
+  .hero-photo{position:relative}
+  .hero-photo img{
+    width:100%;aspect-ratio:16/10;object-fit:cover;object-position:35% 50%;border-radius:24px;
+    border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.5);
+  }
+  @media(max-width:959px){ .hero-photo img{aspect-ratio:16/10} }
+  .hero-badge{
+    position:absolute;bottom:18px;inset-inline-start:18px;
+    background:rgba(11,34,57,.92);border:1px solid var(--line);border-radius:14px;
+    padding:10px 18px;font-weight:900;font-size:1.02rem;
+  }
+  .hero-badge span{color:var(--gold-2)}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  @media(max-width:640px){ section{padding:46px 0} }
+  .sec-head{max-width:44em;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(1.6rem,4.4vw,2.3rem);font-weight:900;margin:0 0 10px;line-height:1.4}
+  .sec-head h2 .gold{color:var(--gold-2)}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.05rem}
+  .rule{width:74px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--gold-2));margin-bottom:18px}
+
+  .services{background:linear-gradient(180deg,var(--navy-2),var(--navy));border-block:1px solid rgba(201,162,75,.18)}
+  .grid{display:grid;gap:20px}
+  @media(min-width:640px){ .grid{grid-template-columns:repeat(2,1fr)} }
+  @media(min-width:1024px){ .grid{grid-template-columns:repeat(4,1fr)} }
+  .svc{
+    background:var(--card);border:1px solid rgba(201,162,75,.22);border-radius:20px;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .svc-body{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .svc h3{margin:0;font-size:1.22rem;font-weight:900}
+  .svc p{margin:0;color:var(--muted);font-size:.99rem}
+  .svc .tag{
+    align-self:flex-start;margin-top:auto;padding-top:10px;
+    color:var(--gold-2);font-weight:800;font-size:.9rem;
+  }
+
+  /* ---------- scope ---------- */
+  .scope-grid{display:grid;gap:36px;align-items:start}
+  @media(min-width:960px){ .scope-grid{grid-template-columns:1fr 1fr} }
+  .scope-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .scope-list li{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--card);border:1px solid rgba(201,162,75,.2);
+    border-radius:16px;padding:16px 18px;
+  }
+  .scope-list .ic{
+    flex:none;width:44px;height:44px;border-radius:12px;
+    background:rgba(201,162,75,.15);color:var(--gold-2);
+    display:grid;place-items:center;
+  }
+  .scope-list .ic svg{width:23px;height:23px}
+  .scope-list b{display:block;font-size:1.06rem;font-weight:900;line-height:1.5}
+  .scope-list span{color:var(--muted);font-size:.97rem}
+  .scope-photo img{
+    width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:24px;
+    border:1px solid var(--line);
+  }
+  @media(max-width:959px){ .scope-photo img{aspect-ratio:16/10} }
+
+
+  /* ---------- gallery slider ---------- */
+  .gallery{background:linear-gradient(180deg,var(--navy),var(--navy-2));border-block:1px solid rgba(201,162,75,.18)}
+  .slider-block{margin-top:52px}
+  .slider-block:first-of-type{margin-top:0}
+  .slider-title{
+    max-width:680px;margin:0 auto 22px;text-align:center;
+    font-size:clamp(1.35rem,3.6vw,1.8rem);font-weight:900;line-height:1.5;
+  }
+  .slider-title .gold{color:var(--gold-2)}
+  .slider{max-width:680px;margin-inline:auto}
+  .slider-stage{position:relative}
+  .slider-viewport{overflow:hidden;border-radius:24px}
+  .slider-track{display:flex;align-items:flex-start;transition:transform .5s ease;will-change:transform}
+  .slider-track.dragging{transition:none}
+  .slide{margin:0;flex:0 0 100%;min-width:0}
+  .slide .ph{
+    position:relative;border-radius:24px;overflow:hidden;background:#081a2e;
+    border:1px solid var(--line);box-shadow:0 24px 50px rgba(0,0,0,.45);
+  }
+  .slide img{
+    width:100%;aspect-ratio:3/4;object-fit:cover;
+    -webkit-user-drag:none;user-select:none;touch-action:pan-y;
+  }
+  .slide img.contain{object-fit:contain}
+  .slide figcaption{padding:20px 6px 4px}
+  .slide figcaption h3{margin:0 0 8px;font-size:1.35rem;font-weight:900;line-height:1.5}
+  .slide figcaption h3 .gold{color:var(--gold-2)}
+  .slide figcaption p{margin:0;color:var(--muted);font-size:1.04rem}
+  .slider-btn{
+    position:absolute;top:calc(min(680px,100vw - 40px) * 4 / 3 / 2);transform:translateY(-50%);z-index:5;
+    width:58px;height:58px;border-radius:50%;border:1px solid var(--line);
+    background:rgba(8,26,46,.88);color:var(--gold-2);cursor:pointer;
+    display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.5);
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+    transition:background .15s ease,color .15s ease;
+  }
+  .slider-btn:hover,.slider-btn:focus-visible{background:var(--gold);color:#241a04;outline:none}
+  .slider-btn:active{transform:translateY(-50%) scale(.95)}
+  .slider-btn svg{width:30px;height:30px}
+  .slider-btn.prev{inset-inline-start:12px}
+  .slider-btn.next{inset-inline-end:12px}
+  @media(max-width:640px){ .slider-btn{width:52px;height:52px} .slider-btn svg{width:27px;height:27px} }
+  .slider-count{
+    position:absolute;top:14px;inset-inline-start:14px;z-index:5;
+    background:rgba(8,26,46,.88);border:1px solid var(--line);border-radius:999px;
+    padding:4px 16px;font-weight:900;font-size:.98rem;color:#fff;line-height:1.6;
+  }
+  .slider-count b{color:var(--gold-2)}
+  .slider-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:18px}
+  .slider-dots button{
+    width:34px;height:34px;border:0;background:transparent;cursor:pointer;padding:0;
+    display:grid;place-items:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  .slider-dots button i{
+    display:block;width:10px;height:10px;border-radius:999px;
+    background:rgba(185,198,212,.45);transition:all .25s ease;
+  }
+  .slider-dots button.on i{width:28px;background:var(--gold)}
+  @media(prefers-reduced-motion:reduce){ .slider-track,.slider-viewport{transition:none} }
+  /* ---------- tap targets ---------- */
+  .btn{position:relative;z-index:1;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  a[href^="tel:"]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .contact-card .num{display:block;padding:4px 10px}
+
+  /* ---------- videos ---------- */
+  .videos{background:linear-gradient(180deg,var(--navy-2),var(--navy))}
+  .video-slider{max-width:430px}
+  .video-slider .slider-btn{top:calc(min(430px,100vw - 40px) * 16 / 9 / 2)}
+  .video-card{margin:0}
+  .video-frame{
+    position:relative;border-radius:24px;overflow:hidden;background:#081a2e;
+    border:1px solid var(--line);box-shadow:0 24px 50px rgba(0,0,0,.45);
+    aspect-ratio:9/16;
+  }
+  .video-frame video{width:100%;height:100%;display:block;object-fit:cover;background:#081a2e}
+  .video-play{
+    position:absolute;inset:0;z-index:3;width:100%;height:100%;
+    border:0;cursor:pointer;padding:0;
+    background:linear-gradient(180deg,rgba(8,26,46,.08),rgba(8,26,46,.38));
+    display:grid;place-items:center;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+    font-family:inherit;
+  }
+  .video-play .disc{
+    width:84px;height:84px;border-radius:50%;
+    background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#241a04;
+    display:grid;place-items:center;box-shadow:0 16px 36px rgba(0,0,0,.55);
+    transition:transform .15s ease;
+  }
+  .video-play:hover .disc,.video-play:focus-visible .disc{transform:scale(1.06)}
+  .video-play:active .disc{transform:scale(.96)}
+  .video-play:focus-visible{outline:3px solid var(--gold-2);outline-offset:-3px}
+  .video-play svg{width:36px;height:36px;margin-inline-start:5px}
+  .video-play .lbl{
+    position:absolute;bottom:22px;inset-inline:0;text-align:center;
+    color:#fff;font-weight:900;font-size:1.08rem;text-shadow:0 2px 10px rgba(0,0,0,.8);
+  }
+  .video-frame.playing .video-play{display:none}
+  .video-dur{
+    position:absolute;top:14px;left:14px;z-index:4;
+    background:rgba(8,26,46,.88);border:1px solid var(--line);border-radius:999px;
+    padding:3px 14px;font-weight:900;font-size:.95rem;color:#fff;line-height:1.6;
+    pointer-events:none;
+  }
+  .video-frame.playing .video-dur{display:none}
+  .video-card figcaption{padding:20px 6px 4px}
+  .video-card figcaption h3{margin:0 0 8px;font-size:1.35rem;font-weight:900;line-height:1.5}
+  .video-card figcaption h3 .gold{color:var(--gold-2)}
+  .video-card figcaption p{margin:0;color:var(--muted);font-size:1.04rem}
+  @media(prefers-reduced-motion:reduce){ .video-play .disc{transition:none} }
+
+  /* ---------- coverage strip ---------- */
+  .strip{
+    background:linear-gradient(135deg,var(--gold-2),var(--gold));
+    color:#241a04;border-radius:24px;padding:34px 30px;
+    display:flex;flex-wrap:wrap;align-items:center;gap:20px 34px;
+  }
+  .strip h2{margin:0;font-size:clamp(1.45rem,4vw,2rem);font-weight:900;line-height:1.45;flex:1 1 320px}
+  .strip p{margin:6px 0 0;font-weight:700;color:#4a3808}
+  .strip .btn{background:var(--navy);color:#fff;min-height:56px;padding:12px 30px;font-size:1.08rem;border-radius:14px}
+  .strip .btn:hover{background:var(--navy-3)}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;gap:20px}
+  @media(min-width:860px){ .contact-grid{grid-template-columns:repeat(3,1fr)} }
+  .contact-card{
+    background:var(--card);border:1px solid rgba(201,162,75,.25);border-radius:20px;
+    padding:28px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;
+  }
+  .contact-card .ic{
+    width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin-bottom:8px;
+    background:rgba(201,162,75,.15);color:var(--gold-2);
+  }
+  .contact-card .ic.wa{background:rgba(37,211,102,.16);color:var(--wa)}
+  .contact-card .ic svg{width:28px;height:28px}
+  .contact-card h3{margin:0;font-size:1.12rem;font-weight:900}
+  .contact-card .num{
+    font-size:1.55rem;font-weight:900;letter-spacing:.5px;color:#fff;line-height:1.4;
+  }
+  .contact-card p{margin:0 0 14px;color:var(--muted);font-size:.97rem}
+  .contact-card .btn{margin-top:auto;width:100%;min-height:52px}
+
+  footer{border-top:1px solid rgba(201,162,75,.2);padding:38px 0 30px;background:#081a2e}
+  .foot-in{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px}
+  .foot-in img{width:64px;height:64px;object-fit:cover;border-radius:14px;background:#fff}
+  .foot-in b{display:block;font-weight:900;font-size:1.08rem}
+  .foot-in span{color:var(--muted);font-size:.93rem}
+  .foot-nums{margin-inline-start:auto;display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:800}
+  .foot-nums a{color:var(--gold-2);padding:6px 0}
+  .copy{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:.9rem;text-align:center}
+
+  /* ---------- floating whatsapp + mobile bar ---------- */
+  .wa-float{
+    position:fixed;z-index:60;inset-inline-end:18px;
+    bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;
+    display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.45);
+  }
+  .wa-float svg{width:32px;height:32px}
+  @media(min-width:860px){ .wa-float{bottom:26px} }
+  .mobile-bar{
+    position:fixed;z-index:55;inset-inline:0;bottom:0;
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:rgba(8,26,46,.96);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+  }
+  .mobile-bar .btn{min-height:54px;font-size:1.05rem;border-radius:14px}
+  @media(min-width:860px){ .mobile-bar{display:none} }
+  @media(prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .btn{transition:none} }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="مؤسسة أشرف خليل">
+      <img src="img-01.jpg" alt="شعار مؤسسة أشرف خليل للمقاولات والتوريدات العامة" />
+      <span>
+        <b>مؤسسة أشرف خليل</b>
+        <span>للمقاولات والتوريدات العامة</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <a class="btn btn-ghost" href="tel:+201030282007">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span dir="ltr">0103 028 2007</span>
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        واتساب
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <img class="hero-logo" src="img-01.jpg" alt="شعار مؤسسة أشرف خليل للمقاولات والتوريدات العامة" />
+        <h1>تنفيذ الأعمال الكهربائية<br /><span class="gold">بجودة تليق بمشروعك</span></h1>
+        <p class="lead">
+          مؤسسة أشرف خليل للمقاولات والتوريدات العامة متخصصة في تنفيذ الأعمال الكهربائية
+          للشقق السكنية والمحلات والمباني الإدارية المتكاملة واللاندسكيب،
+          من مرحلة التأسيس حتى التشطيب والتسليم، في جميع محافظات مصر.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+            تواصل عبر واتساب
+          </a>
+          <a class="btn btn-gold" href="tel:+201030282007">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            اتصل بنا
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            نعمل في جميع أنحاء مصر
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            تنفيذ متكامل من التأسيس حتى التسليم
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            أعمال سكنية وتجارية وإدارية ولاندسكيب
+          </li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="img-02.jpg" alt="فني من مؤسسة أشرف خليل يرتدي الفيست البرتقالي بشعار المؤسسة على ظهره ويركّب لوحة توزيع كهربائية في موقع إنشاء" />
+        <div class="hero-badge">تنفيذ أعمال كهربائية <span>في جميع أنحاء مصر</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- services -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>ماذا ننفّذ؟ <span class="gold">أربعة تخصصات أساسية</span></h2>
+        <p>مهما كان حجم المشروع، نتسلّم الأعمال الكهربائية كاملة ونسلّمها جاهزة للتشغيل.</p>
+      </div>
+      <div class="grid">
+        <article class="svc">
+          <img src="img-03.jpg" alt="إضاءة داخلية حديثة في شقة سكنية" loading="lazy" />
+          <div class="svc-body">
+            <h3>شقق سكنية</h3>
+            <p>تأسيس وتشطيب كهرباء الشقق والوحدات السكنية: تمديدات، لوحات توزيع، مفاتيح وبرايز، وإنارة داخلية بمستوى تشطيب يليق بمنزلك.</p>
+            <span class="tag">تأسيس + تشطيب كامل</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="img-04.jpg" alt="إنارة محلات تجارية بسبوتات وتراكات إضاءة" loading="lazy" />
+          <div class="svc-body">
+            <h3>محلات تجارية</h3>
+            <p>تنفيذ كهرباء المحلات والمعارض بأنظمة إنارة تُبرز منتجاتك، مع توزيع دقيق للأحمال يتحمّل التشغيل اليومي للمحل دون مشكلات.</p>
+            <span class="tag">إنارة عرض وتشغيل</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="img-05.jpg" alt="إنارة مبنى إداري حديث بخطوط إضاءة مدمجة" loading="lazy" />
+          <div class="svc-body">
+            <h3>مباني إدارية متكاملة</h3>
+            <p>تنفيذ الأعمال الكهربائية للمباني الإدارية والمكاتب بشكل متكامل: لوحات رئيسية وفرعية، إنارة، وقوى تشغيل لكل الأدوار.</p>
+            <span class="tag">تنفيذ متكامل للمبنى بالكامل</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="img-06.jpg" alt="إنارة لاندسكيب وحديقة فيلا ليلًا" loading="lazy" />
+          <div class="svc-body">
+            <h3>لاندسكيب وإنارة خارجية</h3>
+            <p>إنارة الحدائق والمساحات الخارجية والممرات والواجهات، بتمديدات آمنة للاستخدام الخارجي ومظهر يُبرز جمال المكان ليلًا.</p>
+            <span class="tag">إنارة حدائق وواجهات</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- scope -->
+  <section id="scope">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>الأعمال الكهربائية <span class="gold">من البداية حتى النهاية</span></h2>
+        <p>نتسلّم المشروع في أي مرحلة، ونواصل العمل حتى التسليم والتشغيل.</p>
+      </div>
+      <div class="scope-grid">
+        <ul class="scope-list">
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+            <span><b>تأسيس وتمديدات</b><span>تمديد الكابلات والمواسير وتجهيز نقاط الكهرباء حسب مخطط المشروع واحتياجات التشغيل.</span></span>
+          </li>
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h3M13 11h3M8 16h3M13 16h3"/></svg></span>
+            <span><b>لوحات توزيع وقواطع</b><span>تركيب وتجميع لوحات التوزيع الرئيسية والفرعية وتوزيع الأحمال بشكل آمن ومتوازن.</span></span>
+          </li>
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>
+            <span><b>إنارة داخلية وخارجية</b><span>تركيب أنظمة الإنارة للمساحات الداخلية والحدائق والواجهات بما يناسب طبيعة كل مكان.</span></span>
+          </li>
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v6M15 2v6M5 8h14v3a7 7 0 0 1-14 0V8zM12 18v4"/></svg></span>
+            <span><b>تشطيب وتسليم</b><span>تركيب المفاتيح والبرايز ووحدات الإنارة، واختبار الأعمال وتسليمها جاهزة للتشغيل.</span></span>
+          </li>
+        </ul>
+        <div class="scope-photo">
+          <img src="img-07.jpg" alt="لوحة توزيع كهربائية بقواطع منظمة" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- gallery -->
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>من <span class="gold">أعمالنا</span></h2>
+        <p>نماذج من مراحل تنفيذ الأعمال الكهربائية، من التأسيس والتمديدات حتى التشطيب والتسليم، مقسّمة بحسب نوع العمل. قلّب بين صور كل قسم بالأسهم أو بالسحب.</p>
+      </div>
+      <div class="slider-block">
+        <h3 class="slider-title">التشطيبات <span class="gold">والإضاءة الداخلية</span></h3>
+        <div class="slider" data-slider data-name="التشطيبات والإضاءة الداخلية">
+          <div class="slider-stage">
+            <div class="slider-viewport">
+              <div class="slider-track">
+            <figure class="slide">
+            <div class="ph"><img src="img-08.jpg" alt="فنيّان من مؤسسة أشرف خليل ينفّذان التمديدات الكهربائية في سقف مبنى قيد الإنشاء" loading="lazy" /></div>
+            <figcaption>
+            <h3>تنفيذ التمديدات والإضاءة <span class="gold">في الأسقف</span></h3>
+            <p>في مرحلة التأسيس نمدّ المواسير والكابلات داخل الأسقف ونجهّز علب التجميع ونقاط الإضاءة وفق مخطط المشروع، بحيث تتوزع الإنارة على المساحات توزيعًا مدروسًا، وتكون التمديدات محمية ومخفية بالكامل قبل أعمال التشطيب، فلا تظهر أي أسلاك مكشوفة بعد التسليم.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img src="img-09.jpg" alt="فنيّان من مؤسسة أشرف خليل يجمّعان لوحة توزيع كهربائية ويختبرانها بأجهزة القياس" loading="lazy" /></div>
+            <figcaption>
+            <h3>تجميع وتوصيل لوحات التوزيع الكهربائية <span class="gold">واختبارها</span></h3>
+            <p>نجمّع لوحات التوزيع الرئيسية والفرعية ونوصّل القواطع والدوائر بتوزيع متوازن للأحمال يحمي الأجهزة والأسلاك من زيادة التيار، ثم نختبر كل دائرة بأجهزة القياس قبل التشغيل للتأكد من سلامة التوصيلات وجاهزية اللوحة للعمل بأمان.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img src="img-10.jpg" alt="فنيّان من مؤسسة أشرف خليل يركّبان المفاتيح ووحدات الإضاءة في شقة سكنية" loading="lazy" /></div>
+            <figcaption>
+            <h3>تشطيبات الشقق السكنية</h3>
+            <p>في مرحلة التشطيب نركّب المفاتيح والبرايز ووحدات الإضاءة والنجف بعناية تليق بمستوى التشطيب الداخلي، ثم نختبر كل نقطة على حدة قبل التسليم، ليتسلّم العميل شقته جاهزة للسكن والتشغيل دون أي ملاحظات.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img src="img-11.jpg" alt="إضاءة سقف جبس بورد مخفية مع وحدات زخرفية مضيئة وسبوتات من تنفيذ مؤسسة أشرف خليل في ريسبشن سكني" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة مخفية <span class="gold">في سقف جبس بورد</span></h3>
+            <p>تنفيذ الإضاءة المخفية في سقف جبس بورد لريسبشن سكني، حيث تنساب الإضاءة غير المباشرة من تجاويف السقف فتمنح المكان توهجًا هادئًا وفخمًا دون وهج مباشر، وتتوسط السقف وحدات زخرفية مضيئة بنقوش هندسية تضيف لمسة جمالية مميزة، بينما توزع السبوتات المدمجة إضاءة مركزة على أركان الريسبشن. توزيع مدروس لطبقات الإضاءة يجمع بين الراحة البصرية والمظهر الراقي.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-12.jpg" alt="ممر سكني من تنفيذ مؤسسة أشرف خليل بإضاءة خطية مدمجة في السقف وإضاءة جدارية على شكل نبض قلب ودلاية إضاءة" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة خطية في الممر <span class="gold">ونبض قلب جداري</span></h3>
+            <p>ممر سكني من تنفيذ المؤسسة، ترسم فيه خطوط الإضاءة المدمجة في السقف مسار الحركة وتمنح الممر إحساسًا بالاتساع، بينما تضفي الإضاءة الجدارية على هيئة نبض قلب لمسة فنية لافتة على الجدار. وتتوسط السقف دلاية إضاءة تضيف طبقة ثالثة من الضوء، في توزيع مدروس يجمع بين الإضاءة العامة والديكورية، مع ضبط دقيق لاستقامة مسارات البروفايل وزواياها قبل أعمال الدهانات.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-13.jpg" alt="ممر من تنفيذ مؤسسة أشرف خليل بإضاءة خطية دافئة ممتدة بين السقف والجدران بتصميم متعرج" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة خطية دافئة <span class="gold">متعرجة بين السقف والجدران</span></h3>
+            <p>خط إضاءة واحد متواصل ينتقل من الجدار إلى السقف ثم يعود إلى الجدار المقابل بزوايا متعرجة متناسقة، فيحوّل الممر الضيق إلى مشهد بصري ممتع ويقود العين نحو نهايته. اخترنا درجة إضاءة دافئة تمنح المكان إحساسًا بالراحة، مع إخفاء كامل لمسارات التغذية داخل الجبس والجدران، فلا يظهر من العمل سوى خط الضوء النظيف.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-14.jpg" alt="سقف من تنفيذ مؤسسة أشرف خليل بإضاءة خطية هندسية على شكل معينات مع سبوتات مدمجة" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة خطية هندسية <span class="gold">على شكل معيّنات</span></h3>
+            <p>سقف تتشابك فيه خطوط الإضاءة المدمجة لتشكّل معيّنات هندسية متداخلة تمنح الغرفة طابعًا عصريًا جريئًا، وتتوزع بينها سبوتات مدمجة تضيف إضاءة مركزة على أركان المكان. تنفيذ مثل هذه التصميمات يتطلب ضبطًا دقيقًا لزوايا القطع والتقاء الخطوط، وهو ما نحرص عليه في مرحلة التأسيس قبل تركيب ألواح الجبس وإغلاق السقف.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-15.jpg" alt="سقف من تنفيذ مؤسسة أشرف خليل بإطارات إضاءة خطية متداخلة وسبوتات أثناء مرحلة التشطيب" loading="lazy" /></div>
+            <figcaption>
+            <h3>إطارات إضاءة خطية متداخلة <span class="gold">أثناء التشطيب</span></h3>
+            <p>أثناء مرحلة التشطيب، تظهر إطارات الإضاءة الخطية المتداخلة في السقف مضيئة قبل اكتمال أعمال الجدران، في إطارين مستطيلين متداخلين يرسمان حدود المساحة ويمنحانها عمقًا بصريًا. وتتوسطهما سبوتات مدمجة ودلاية مؤقتة للعمل، بينما تظهر دقة استقامة الخطوط وتساوي شدة الإضاءة على امتدادها، وهي نتيجة تأسيس سليم لمسارات البروفايل وتغذيتها.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-16.jpg" alt="غرفة من تنفيذ مؤسسة أشرف خليل بإضاءة مخفية في بيت نور جبس ونجفة عصرية وسبوتات" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة مخفية في بيت نور <span class="gold">ونجفة عصرية</span></h3>
+            <p>غرفة تعتمد على ثلاث طبقات من الإضاءة: إضاءة مخفية تنساب بهدوء من بيت النور الجبس حول محيط السقف فتمنح المكان توهجًا ناعمًا دون وهج مباشر، ونجفة عصرية تتوسط السقف كنقطة جذب رئيسية، وسبوتات مدمجة موزعة على الأطراف لإضاءة عملية متوازنة. توزيع يجمع بين الفخامة والراحة البصرية ويناسب غرف النوم والمعيشة على حد سواء.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-17.jpg" alt="ريسبشن واسع من تنفيذ مؤسسة أشرف خليل بإضاءة تراك مغناطيسي في السقف وإضاءة مخفية في الخلفية" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة تراك مغناطيسي <span class="gold">في ريسبشن واسع</span></h3>
+            <p>ريسبشن واسع نفّذنا إضاءته بنظام التراك المغناطيسي المدمج في السقف، حيث تُركّب وحدات الإضاءة على مسارات مغناطيسية وتُحرّك وتُستبدل بسهولة دون أي تعديل في التمديدات، ما يمنح العميل مرونة كاملة في توزيع الضوء مع تغيّر الأثاث. وفي الخلفية تنساب إضاءة مخفية من بيت النور تضيف عمقًا ودفئًا للمشهد، وتنعكس الإضاءة على الأرضية اللامعة فتضاعف إحساس الاتساع.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-18.jpg" alt="سقف من تنفيذ مؤسسة أشرف خليل ببيت نور وإضاءة مخفية دافئة ونجفة حلقية عصرية وسبوتات" loading="lazy" /></div>
+            <figcaption>
+            <h3>بيت نور بإضاءة دافئة <span class="gold">ونجفة حلقية عصرية</span></h3>
+            <p>سقف ببيت نور واسع تنساب من حوافه إضاءة مخفية دافئة ترسم إطارًا مضيئًا حول الغرفة وتمنحها إحساسًا بالاحتواء، وتتدلى من وسطه نجفة حلقية عصرية بتصميم انسيابي تضيف لمسة فنية، بينما توزع السبوتات المدمجة في الإطار الجانبي إضاءة عملية على أركان المكان. تناغم مدروس بين درجة حرارة الإضاءة الدافئة وتصميم النجفة يجعل السقف نفسه قطعة ديكور.</p>
+            </figcaption>
+            </figure>
+              </div>
+            </div>
+            <div class="slider-count" aria-live="polite">الصورة <b class="slider-current">1</b> من <span class="slider-total">11</span></div>
+            <button class="slider-btn prev slider-prev" type="button" aria-label="الصورة السابقة في التشطيبات والإضاءة الداخلية">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button class="slider-btn next slider-next" type="button" aria-label="الصورة التالية في التشطيبات والإضاءة الداخلية">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+          </div>
+          <div class="slider-dots" role="tablist" aria-label="التنقل بين صور التشطيبات والإضاءة الداخلية"></div>
+        </div>
+      </div>
+
+      <div class="slider-block">
+        <h3 class="slider-title">اللوحات <span class="gold">والتأسيس</span></h3>
+        <div class="slider" data-slider data-name="اللوحات والتأسيس">
+          <div class="slider-stage">
+            <div class="slider-viewport">
+              <div class="slider-track">
+            <figure class="slide">
+            <div class="ph"><img src="img-19.jpg" alt="لوحة توزيع كهربائية رئيسية من تنفيذ مؤسسة أشرف خليل، بقواطع رئيسية وفرعية وباسبارات نحاسية ملوّنة بألوان الفازات وكابلات رئيسية سميكة مرتبة" loading="lazy" /></div>
+            <figcaption>
+            <h3>لوحة توزيع رئيسية <span class="gold">بباسبارات نحاسية</span></h3>
+            <p>لوحة توزيع رئيسية من تنفيذ المؤسسة، تتوسطها الباسبارات النحاسية الملوّنة بألوان الفازات الثلاثة لتسهيل التمييز بينها أثناء التشغيل والصيانة، وتتوزع على جانبيها القواطع الرئيسية والفرعية التي تحمي كل دائرة من زيادة التيار. وفي أسفل اللوحة تدخل الكابلات الرئيسية السميكة مرتبة ومربوطة بعناية، مع بارات مخصصة للتأريض وخط التعادل، بما يضمن توزيعًا متوازنًا للأحمال وتشغيلًا آمنًا للمبنى بالكامل.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img src="img-20.jpg" alt="لوحة توزيع كهربائية فرعية من تنفيذ مؤسسة أشرف خليل، بصفوف قواطع أحادية وثلاثية وأسلاك مرتبة ومرقّمة حسب الفازات" loading="lazy" /></div>
+            <figcaption>
+            <h3>لوحة توزيع فرعية <span class="gold">بتنظيم دقيق للدوائر</span></h3>
+            <p>لوحة توزيع فرعية من تنفيذ المؤسسة، تضم صفوفًا من القواطع الأحادية والثلاثية التي تغذي دوائر الإنارة والقوى، مع ترقيم واضح للفازات L1 وL2 وL3 على كل مجموعة لتسهيل تتبّع أي دائرة عند الصيانة. وتظهر الأسلاك مرتبة ومجمّعة في مسارات منظمة بأطراف توصيل مضغوطة ونهايات معزولة، وهو تنظيم يختصر وقت الصيانة ويمنع الأخطاء ويحافظ على سلامة التوصيلات على المدى الطويل.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-21.jpg" alt="لوحة كهربائية من تنفيذ مؤسسة أشرف خليل تضم قسم تحكم BMS ومؤقّتًا زمنيًا وقواطع وباسبارات ملوّنة بألوان الفازات" loading="lazy" /></div>
+            <figcaption>
+            <h3>لوحة تحكم <span class="gold">BMS ومؤقّت زمني</span></h3>
+            <p>لوحة كهربائية من تنفيذ المؤسسة تجمع بين التوزيع والتحكم في آن واحد: في أعلاها قسم مخصص لأنظمة إدارة المبنى BMS لمتابعة الدوائر والتحكم فيها، وبجواره مؤقّت زمني لتشغيل الإنارة والأحمال وإيقافها في مواعيد محددة تلقائيًا. وفي الأسفل تتوزع القواطع على جانبي الباسبارات الملوّنة بألوان الفازات الثلاثة، مع أطراف توصيل مرقّمة وأسلاك مرتبة في مسارات واضحة تسهّل الصيانة وتضمن تشغيلًا آمنًا ومنظمًا للمبنى.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img src="img-22.jpg" alt="لوحة توزيع فرعية من تنفيذ مؤسسة أشرف خليل بصفوف قواطع وكونتاكتورات وأسلاك مرقّمة حسب الفازات L1 وL2 وL3" loading="lazy" /></div>
+            <figcaption>
+            <h3>لوحة توزيع فرعية <span class="gold">بكونتاكتورات تحكم</span></h3>
+            <p>لوحة توزيع فرعية من تنفيذ المؤسسة، تضم صفوفًا من القواطع التي تغذي دوائر الإنارة والقوى، وبجوارها كونتاكتورات للتحكم في تشغيل الأحمال وفصلها بأمان. وتظهر نهايات الأسلاك مرقّمة ومميزة بألوان الفازات L1 وL2 وL3، ومجمّعة في مسارات منظمة داخل مجاري الأسلاك، وهو تنظيم دقيق يختصر وقت تتبّع أي دائرة عند الصيانة ويمنع أخطاء التوصيل.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-23.jpg" alt="تأسيس وتمديد مواسير الكهرباء من تنفيذ مؤسسة أشرف خليل في سقف خرساني، بخطوط متوازية منظمة وعلب توزيع ونقاط إضاءة موزعة على السقف" loading="lazy" /></div>
+            <figcaption>
+            <h3>تأسيس مواسير الكهرباء <span class="gold">في السقف الخرساني</span></h3>
+            <p>مرحلة التأسيس من تنفيذ المؤسسة، حيث تُمدّ مواسير الكهرباء في السقف الخرساني بخطوط متوازية منظمة تسير في مسارات مستقيمة من لوحة التوزيع إلى كل نقطة في المكان، وتتفرع منها خطوط فرعية إلى علب التوزيع ونقاط الإضاءة الموزعة على السقف وفق المخطط. هذا التنظيم في مرحلة التأسيس هو أساس عمل نظيف: يسهّل سحب الأسلاك لاحقًا، ويمنع تعارض المسارات، ويجعل تتبّع أي دائرة عند الصيانة أمرًا واضحًا ومباشرًا.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-24.jpg" alt="تفاصيل تمديدات مواسير وعلب توزيع من تنفيذ مؤسسة أشرف خليل في سقف، بمسارات مستقيمة وزوايا منظمة وتثبيت منتظم للمواسير" loading="lazy" /></div>
+            <figcaption>
+            <h3>تفاصيل التمديدات <span class="gold">وعلب التوزيع في السقف</span></h3>
+            <p>تفاصيل قريبة من تمديدات المؤسسة في الأسقف: مواسير تسير في مسارات مستقيمة وتنعطف بزوايا منظمة وانحناءات محسوبة تحافظ على سهولة سحب الأسلاك داخلها، وتلتقي عند علب توزيع مثبتة في مواضع مدروسة لتجميع الدوائر وتفرعها إلى نقاط الإضاءة. وتُثبّت المواسير على السقف بمشابك منتظمة المسافات تمنع ترهلها أو حركتها، فتبقى التمديدات ثابتة وآمنة قبل أعمال المحارة والتشطيب.</p>
+            </figcaption>
+            </figure>
+              </div>
+            </div>
+            <div class="slider-count" aria-live="polite">الصورة <b class="slider-current">1</b> من <span class="slider-total">6</span></div>
+            <button class="slider-btn prev slider-prev" type="button" aria-label="الصورة السابقة في اللوحات والتأسيس">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button class="slider-btn next slider-next" type="button" aria-label="الصورة التالية في اللوحات والتأسيس">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+          </div>
+          <div class="slider-dots" role="tablist" aria-label="التنقل بين صور اللوحات والتأسيس"></div>
+        </div>
+      </div>
+
+      <div class="slider-block">
+        <h3 class="slider-title">إضاءة اللاندسكيب <span class="gold">والنخيل</span></h3>
+        <div class="slider" data-slider data-name="إضاءة اللاندسكيب والنخيل">
+          <div class="slider-stage">
+            <div class="slider-viewport">
+              <div class="slider-track">
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-25.jpg" alt="إضاءة لاندسكيب وممشى من أعمال مؤسسة أشرف خليل في حدائق الفسطاط بالقاهرة وقت الغروب، مع سيارة بيك أب بيضاء تحمل شعار المؤسسة وثلاثة عمال بالفيست البرتقالي بجوارها، وإضاءة خطية أرضية وإضاءة سور زجاجي وأعمدة إنارة" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة لاندسكيب في <span class="gold">حدائق الفسطاط بالقاهرة</span></h3>
+            <p>من أعمال المؤسسة في مشروع بحدائق الفسطاط في القاهرة: تنفيذ إضاءة ممشى ولاندسكيب وقت الغروب، بخطوط إضاءة أرضية مدمجة في أرضية الممشى ترسم مساره وتوجّه حركة الزوار، وإضاءة خطية ممتدة على امتداد السور الزجاجي تُبرز حدود الممشى وتمنحه مظهرًا عصريًا، مع إضاءة مخصصة للنخيل تُبرز جذوعه وسعفه وتضفي على اللاندسكيب طابعًا مميزًا، بينما تنتشر أعمدة الإنارة في الخلفية لتغطي المساحات الخضراء المحيطة. تمديدات خارجية آمنة تتحمّل عوامل الطقس، وتوزيع مدروس يجعل المكان آمنًا ومبهرًا بعد غروب الشمس.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-26.jpg" alt="إضاءة نخيل من أعمال مؤسسة أشرف خليل في منطقة لاندسكيب بجانب بحيرة وقت الغروب، بكشافات مثبتة على جذوع النخيل تضيء قممها بإضاءة دافئة" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة النخيل <span class="gold">في اللاندسكيب</span></h3>
+            <p>من أعمال إضاءة اللاندسكيب التي تنفذها المؤسسة: إضاءة نخيل في منطقة خضراء بجانب بحيرة وقت الغروب، حيث تُثبّت كشافات على جذوع النخيل وتُوجَّه إلى الأعلى فتضيء قممها بإضاءة دافئة تُبرز شكل النخلة وتمنحها حضورًا مهيبًا في المشهد الليلي. وتُمدّ التغذية الكهربائية للكشافات بتمديدات خارجية آمنة تتحمّل عوامل الطقس، مع ضبط زوايا الإضاءة بما يخلق توازنًا بين جمال المنظر وراحة العين، فتتحول النخيل إلى عناصر مضيئة ترسم ملامح المكان بعد غروب الشمس.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-27.jpg" alt="إضاءة أرضية من أعمال مؤسسة أشرف خليل حول بحيرة ومنحدرات لاندسكيب ونخيل وقت الغروب، مع انعكاس الإضاءة على سطح الماء" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة أرضية حول البحيرة <span class="gold">ومنحدرات اللاندسكيب</span></h3>
+            <p>من أعمال إضاءة اللاندسكيب التي تنفذها المؤسسة: وحدات إضاءة أرضية موزعة حول بحيرة وعلى منحدرات اللاندسكيب المحيطة بها، ترسم حدود المساحات الخضراء وتُبرز النخيل المنتشر على الضفاف وقت الغروب. وينعكس ضوء الوحدات على سطح الماء فيضاعف جمال المشهد ويمنح المكان إحساسًا بالهدوء والفخامة، مع تمديدات خارجية آمنة وتوزيع مدروس يوازن بين إضاءة المسارات وإبراز عناصر اللاندسكيب دون إفراط.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-28.jpg" alt="إضاءة نخيل ومسطحات خضراء من أعمال مؤسسة أشرف خليل على ضفة بحيرة، مع انعكاس النخيل والإضاءة في الماء ومبانٍ سكنية في الخلفية" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة النخيل والمسطحات الخضراء <span class="gold">على ضفة البحيرة</span></h3>
+            <p>إضاءة لاندسكيب على ضفة بحيرة، حيث تتوزع وحدات الإضاءة الأرضية بين النخيل وعلى المسطحات الخضراء المنحدرة نحو الماء، فتُبرز جذوع النخيل وسعفه وتمنح الضفة حضورًا بصريًا مميزًا عند الغروب. وينعكس النخيل وأضواؤه على سطح البحيرة في مشهد متناسق تكتمل خلفيته بالمباني السكنية المحيطة، وهو توزيع يجمع بين جمال المنظر الليلي وسلامة الحركة حول الماء.</p>
+            </figcaption>
+            </figure>
+            <figure class="slide">
+            <div class="ph"><img class="contain" src="img-29.jpg" alt="وحدات إضاءة أرضية من أعمال مؤسسة أشرف خليل موزعة على منحدرات اللاندسكيب وبين النخيل والأشجار أثناء التنفيذ" loading="lazy" /></div>
+            <figcaption>
+            <h3>وحدات إضاءة أرضية على منحدرات <span class="gold">اللاندسكيب أثناء التنفيذ</span></h3>
+            <p>أثناء تنفيذ إضاءة لاندسكيب واسعة، تتوزع وحدات الإضاءة الأرضية على المنحدرات الخضراء وبين النخيل والأشجار وفق مخطط يراعي طبيعة الأرض ومسارات الحركة، فتضيء كل وحدة محيطها بإضاءة دافئة تُظهر تفاصيل الزرع وتدرجات المنحدر. وتظهر في مقدمة المشهد التمديدات أثناء العمل، وهي مرحلة نحرص فيها على حماية الكابلات وتثبيتها بعناية قبل الردم والتشطيب، لتخرج الإضاءة في صورتها النهائية آمنة ومتوازنة وتدوم.</p>
+            </figcaption>
+            </figure>
+                        <figure class="slide">
+            <div class="ph"><img class="contain" src="img-30.jpg" alt="إضاءة نخيل ونباتات ليلًا من أعمال مؤسسة أشرف خليل بجانب بحيرة، مع انعكاس الإضاءة على الماء ومبنى مضاء في الخلفية" loading="lazy" /></div>
+            <figcaption>
+            <h3>إضاءة النخيل والنباتات ليلًا <span class="gold">بجانب البحيرة</span></h3>
+            <p>مشهد ليلي من أعمال إضاءة اللاندسكيب التي تنفذها المؤسسة: كشافات مثبتة عند قواعد النخيل والنباتات توجّه ضوءها إلى الأعلى فتُبرز الجذوع والسعف في الظلام، بينما تنعكس أضواء المكان على سطح البحيرة المجاورة ويظهر المبنى المضاء في الخلفية. توزيع مدروس لشدة الإضاءة وزواياها يجعل الزرع بطل المشهد الليلي دون إفراط يزعج العين، بتمديدات خارجية آمنة تتحمّل الرطوبة وعوامل الطقس.</p>
+            </figcaption>
+            </figure>
+<figure class="slide">
+            <div class="ph"><img src="img-31.jpg" alt="فنيّان من مؤسسة أشرف خليل يركّبان إضاءة حديقة فيلا في المساء" loading="lazy" /></div>
+            <figcaption>
+            <h3>تنفيذ إضاءة اللاندسكيب <span class="gold">والحدائق</span></h3>
+            <p>ننفّذ إضاءة الحدائق والممرات والمساحات الخارجية بتمديدات آمنة مخصصة للاستخدام الخارجي تتحمّل عوامل الطقس، مع توزيع وحدات الإضاءة بما يُبرز جمال الزرع والواجهات ليلًا ويمنح المكان إحساسًا بالأمان والفخامة في آن واحد.</p>
+            </figcaption>
+            </figure>
+              </div>
+            </div>
+            <div class="slider-count" aria-live="polite">الصورة <b class="slider-current">1</b> من <span class="slider-total">7</span></div>
+            <button class="slider-btn prev slider-prev" type="button" aria-label="الصورة السابقة في إضاءة اللاندسكيب والنخيل">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button class="slider-btn next slider-next" type="button" aria-label="الصورة التالية في إضاءة اللاندسكيب والنخيل">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+          </div>
+          <div class="slider-dots" role="tablist" aria-label="التنقل بين صور إضاءة اللاندسكيب والنخيل"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- videos -->
+  <section class="videos" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>من <span class="gold">مواقع العمل</span></h2>
+        <p>شاهد جانبًا من تنفيذ أعمالنا في المواقع، من تركيب وحدات الإضاءة أثناء العمل حتى ظهور النتيجة وقت الغروب. قلّب بين الفيديوهات بالأسهم أو بالسحب، واضغط زر التشغيل لمشاهدة كل فيديو.</p>
+      </div>
+      <div class="slider video-slider" data-slider data-name="من مواقع العمل" data-kind="video">
+        <div class="slider-stage">
+          <div class="slider-viewport">
+            <div class="slider-track">
+            <figure class="video-card slide">
+            <div class="video-frame">
+            <video controls playsinline preload="none" poster="img-32.jpg" aria-label="فيديو تركيب وحدات إضاءة النخيل على الجذوع أثناء التنفيذ">
+            <source src="file-33.mp4" type="video/mp4" />
+            </video>
+            <span class="video-dur" dir="ltr">2:11</span>
+            <button class="video-play" type="button" aria-label="تشغيل فيديو تركيب إضاءة النخيل على الجذوع">
+            <span class="disc">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.03 1.03 0 0 0 0-1.76L9.56 4.26A1.03 1.03 0 0 0 8 5.14z"/></svg>
+            </span>
+            <span class="lbl">تشغيل الفيديو</span>
+            </button>
+            </div>
+            <figcaption>
+            <h3>تركيب إضاءة النخيل <span class="gold">على الجذوع</span></h3>
+            <p>أثناء تنفيذ إضاءة اللاندسكيب، يثبّت فريق المؤسسة وحدات الإضاءة على جذوع النخيل ويوجّهها إلى الأعلى، لتُبرز قمم النخيل بإضاءة دافئة بعد غروب الشمس. وتُمدّ التغذية الكهربائية لكل وحدة بتمديدات خارجية آمنة تتحمّل عوامل الطقس، مع تثبيت محكم يحافظ على زاوية الإضاءة دون أن يتأثر النخيل.</p>
+            </figcaption>
+            </figure>
+            <figure class="video-card slide">
+            <div class="video-frame">
+            <video controls playsinline preload="none" poster="img-34.jpg" aria-label="فيديو إضاءة الممرات واللاندسكيب بوحدات إضاءة أرضية وقت الغروب">
+            <source src="file-35.mp4" type="video/mp4" />
+            </video>
+            <span class="video-dur" dir="ltr">0:54</span>
+            <button class="video-play" type="button" aria-label="تشغيل فيديو إضاءة الممرات واللاندسكيب وقت الغروب">
+            <span class="disc">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.03 1.03 0 0 0 0-1.76L9.56 4.26A1.03 1.03 0 0 0 8 5.14z"/></svg>
+            </span>
+            <span class="lbl">تشغيل الفيديو</span>
+            </button>
+            </div>
+            <figcaption>
+            <h3>إضاءة الممرات واللاندسكيب <span class="gold">وقت الغروب</span></h3>
+            <p>وحدات إضاءة أرضية موزعة على امتداد الممرات وبين المساحات الخضراء والنخيل، ترسم مسار الحركة وتمنح المكان إضاءة هادئة وآمنة عند الغروب. توزيع مدروس يوازن بين إضاءة الطريق وإبراز عناصر اللاندسكيب، بتمديدات خارجية آمنة مصممة للعمل في الهواء الطلق على مدار العام.</p>
+            </figcaption>
+            </figure>
+            <figure class="video-card slide">
+            <div class="video-frame">
+            <video controls playsinline preload="none" poster="img-36.jpg" aria-label="فيديو تمديد كابلات ومواسير كهرباء في خندق رملي بجانب بحيرة أثناء تنفيذ البنية التحتية لأعمال اللاندسكيب">
+            <source src="file-37.mp4" type="video/mp4" />
+            </video>
+            <span class="video-dur" dir="ltr">0:27</span>
+            <button class="video-play" type="button" aria-label="تشغيل فيديو تمديد الكابلات في الخندق الرملي">
+            <span class="disc">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.88l10.5-6.86a1.03 1.03 0 0 0 0-1.76L9.56 4.26A1.03 1.03 0 0 0 8 5.14z"/></svg>
+            </span>
+            <span class="lbl">تشغيل الفيديو</span>
+            </button>
+            </div>
+            <figcaption>
+            <h3>تمديد الكابلات في خندق رملي <span class="gold">بجانب البحيرة</span></h3>
+            <p>من مرحلة البنية التحتية التي تسبق إضاءة اللاندسكيب: يمدّ فريق المؤسسة الكابلات ومواسير الكهرباء داخل خندق رملي بجانب البحيرة، بمشاركة العمال والحفار في تجهيز المسارات وحماية التمديدات قبل الردم. هذه المرحلة هي أساس إضاءة خارجية آمنة تدوم، إذ تُحمى الكابلات داخل المواسير وتُمدّ على أعماق مدروسة بعيدًا عن أعمال الزراعة والري اللاحقة.</p>
+            </figcaption>
+            </figure>
+            </div>
+          </div>
+          <div class="slider-count" aria-live="polite">الفيديو <b class="slider-current">1</b> من <span class="slider-total">3</span></div>
+          <button class="slider-btn prev slider-prev" type="button" aria-label="الفيديو السابق">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button class="slider-btn next slider-next" type="button" aria-label="الفيديو التالي">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+          </button>
+        </div>
+        <div class="slider-dots" role="tablist" aria-label="التنقل بين فيديوهات من مواقع العمل"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- coverage -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="strip">
+        <div style="flex:1 1 320px">
+          <h2>نعمل في جميع أنحاء مصر</h2>
+          <p>لديك مشروع سكني أو تجاري أو إداري في أي محافظة؟ أرسل إلينا تفاصيله عبر واتساب وسنرد عليك.</p>
+        </div>
+        <a class="btn" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:22px;height:22px"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          أرسل تفاصيل مشروعك
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>تواصل معنا <span class="gold">وابدأ مشروعك</span></h2>
+        <p>اتصل بنا هاتفيًا أو عبر واتساب، وأخبرنا بنوع المشروع وموقعه ومرحلته الحالية.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="ic wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          </span>
+          <h3>واتساب</h3>
+          <a class="num" dir="ltr" href="tel:+201030282007">0103 028 2007</a>
+          <p>أرسل تفاصيل المشروع أو صور الموقع وسنرد عليك.</p>
+          <a class="btn btn-wa" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener">افتح واتساب</a>
+        </div>
+        <div class="contact-card">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <h3>اتصال مباشر</h3>
+          <a class="num" dir="ltr" href="tel:+201030282007">0103 028 2007</a>
+          <p>للاستفسار عن تنفيذ مشروعك الكهربائي.</p>
+          <a class="btn btn-gold" href="tel:+201030282007">اتصل الآن</a>
+        </div>
+        <div class="contact-card">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <h3>رقم إضافي</h3>
+          <a class="num" dir="ltr" href="tel:+201140418542">0114 041 8542</a>
+          <p>رقم آخر للتواصل والمتابعة.</p>
+          <a class="btn btn-ghost" href="tel:+201140418542">اتصل بالرقم الإضافي</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <img src="img-01.jpg" alt="شعار مؤسسة أشرف خليل" />
+      <div>
+        <b>مؤسسة أشرف خليل</b>
+        <span>للمقاولات والتوريدات العامة — تنفيذ الأعمال الكهربائية في جميع أنحاء مصر</span>
+      </div>
+      <div class="foot-nums">
+        <a href="tel:+201030282007" dir="ltr">0103 028 2007</a>
+        <a href="tel:+201140418542" dir="ltr">0114 041 8542</a>
+      </div>
+    </div>
+    <div class="copy">© مؤسسة أشرف خليل للمقاولات والتوريدات العامة — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener" aria-label="تواصل واتساب على رقم 01030282007">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+</a>
+
+<nav class="mobile-bar" aria-label="تواصل سريع">
+  <a class="btn btn-wa" href="https://wa.me/201030282007?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%D9%91%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%85%D8%B9%D9%83%D9%85%20%D9%81%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9.%20%D9%87%D9%84%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+    واتساب
+  </a>
+  <a class="btn btn-gold" href="tel:+201030282007">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    اتصال
+  </a>
+</nav>
+
+<script>
+/* Sliders: three photo sliders by work type + one video slider.
+   Each has its own arrows, counter, dots and swipe. Photo sliders
+   auto-advance only while on screen, staggered so they do not all
+   move at once; the video slider never autoplays. */
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sliders = document.querySelectorAll('[data-slider]');
+
+  sliders.forEach(function (slider, sliderIdx) {
+    var viewport = slider.querySelector('.slider-viewport');
+    var track = slider.querySelector('.slider-track');
+    var slides = track.querySelectorAll('.slide');
+    var prevBtn = slider.querySelector('.slider-prev');
+    var nextBtn = slider.querySelector('.slider-next');
+    var currentEl = slider.querySelector('.slider-current');
+    var totalEl = slider.querySelector('.slider-total');
+    var dotsBox = slider.querySelector('.slider-dots');
+    var isVideo = slider.getAttribute('data-kind') === 'video';
+    var name = slider.getAttribute('data-name') || '';
+    var unit = isVideo ? 'الفيديو' : 'الصورة';
+    var total = slides.length;
+    var index = 0;
+    var dots = [];
+
+    totalEl.textContent = total;
+
+    for (var i = 0; i < total; i++) {
+      (function (n) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', 'عرض ' + unit + ' ' + (n + 1) + ' من ' + total + ' في ' + name);
+        b.innerHTML = '<i></i>';
+        b.addEventListener('click', function () { go(n); interact(); });
+        dotsBox.appendChild(b);
+        dots.push(b);
+      })(i);
+    }
+
+    function pauseVideos() {
+      slider.querySelectorAll('video').forEach(function (v) {
+        if (!v.paused) v.pause();
+      });
+    }
+    function render(dx) {
+      var w = viewport.clientWidth;
+      track.style.transform = 'translateX(' + (index * w + (dx || 0)) + 'px)';
+      /* Fixed height per slider: media aspect ratio + tallest caption,
+         so advancing slides never shifts the layout below. Computed
+         from the aspect ratio, not slide offsetHeight, which can be
+         mis-measured before images load. */
+      var capH = 0;
+      slides.forEach(function (s) {
+        var c = s.querySelector('figcaption');
+        if (c && c.offsetHeight > capH) capH = c.offsetHeight;
+      });
+      var mediaH = w * (isVideo ? 16 / 9 : 4 / 3);
+      viewport.style.height = (mediaH + capH) + 'px';
+      currentEl.textContent = index + 1;
+      for (var i = 0; i < total; i++) {
+        dots[i].className = i === index ? 'on' : '';
+        dots[i].setAttribute('aria-current', i === index ? 'true' : 'false');
+        slides[i].setAttribute('aria-hidden', i === index ? 'false' : 'true');
+        if ('inert' in slides[i]) slides[i].inert = i !== index;
+      }
+    }
+    function go(n) {
+      var target = ((n % total) + total) % total;
+      if (isVideo && target !== index) pauseVideos();
+      index = target;
+      render(0);
+    }
+    function next() { go(index + 1); }
+    function prev() { go(index - 1); }
+
+    /* autoplay (photos only): staggered per slider, only while visible,
+       pauses on hover/focus/interaction, then resumes */
+    var pauseUntil = Date.now() + sliderIdx * 1700;
+    var hovering = false;
+    var visible = false;
+    function interact() { pauseUntil = Date.now() + 9000; }
+    if (!isVideo && !reduced) {
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          visible = entries[0].isIntersecting;
+        }, { threshold: 0.35 }).observe(slider);
+      } else {
+        visible = true;
+      }
+      setInterval(function () {
+        if (!visible || hovering || document.hidden || Date.now() < pauseUntil) return;
+        next();
+      }, 4500);
+    }
+    slider.addEventListener('mouseenter', function () { hovering = true; });
+    slider.addEventListener('mouseleave', function () {
+      hovering = false;
+      pauseUntil = Math.max(pauseUntil, Date.now() + 2500);
+    });
+    slider.addEventListener('focusin', function () { hovering = true; });
+    slider.addEventListener('focusout', function () { hovering = false; interact(); });
+
+    /* RTL: forward (next) points left, back (prev) points right */
+    nextBtn.addEventListener('click', function () { next(); interact(); });
+    prevBtn.addEventListener('click', function () { prev(); interact(); });
+    slider.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { next(); interact(); }
+      if (e.key === 'ArrowRight') { prev(); interact(); }
+    });
+
+    /* swipe / drag: dragging right reveals the next slide (it sits to the left in RTL).
+       On the video slider, ignore drags that start on the controls/play button. */
+    var startX = null, startY = null, dragging = false;
+    viewport.addEventListener('pointerdown', function (e) {
+      if (e.target.closest('button, video')) { startX = null; return; }
+      startX = e.clientX; startY = e.clientY; dragging = false;
+    });
+    viewport.addEventListener('pointermove', function (e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (!dragging && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) {
+        dragging = true;
+        track.classList.add('dragging');
+        try { viewport.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      if (dragging) render(dx);
+    });
+    function endSwipe(e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX;
+      startX = null; startY = null;
+      track.classList.remove('dragging');
+      if (dragging && dx > 48) next();
+      else if (dragging && dx < -48) prev();
+      else render(0);
+      if (dragging) interact();
+      dragging = false;
+    }
+    viewport.addEventListener('pointerup', endSwipe);
+    viewport.addEventListener('pointercancel', endSwipe);
+
+    window.addEventListener('resize', function () { render(0); });
+    window.addEventListener('load', function () { render(0); });
+    slider.querySelectorAll('img').forEach(function (img) {
+      img.addEventListener('load', function () { render(0); });
+    });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { render(0); });
+    }
+
+    go(0);
+  });
+})();
+
+/* work videos: big play button, native controls, never autoplay;
+   starting one pauses the other */
+(function () {
+  var frames = document.querySelectorAll('.video-frame');
+  var videos = [];
+  frames.forEach(function (frame) {
+    var video = frame.querySelector('video');
+    var btn = frame.querySelector('.video-play');
+    if (!video || !btn) return;
+    videos.push(video);
+    btn.addEventListener('click', function () {
+      var p = video.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+    video.addEventListener('play', function () {
+      frame.classList.add('playing');
+      videos.forEach(function (other) {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+    video.addEventListener('pause', function () { frame.classList.remove('playing'); });
+    video.addEventListener('ended', function () { frame.classList.remove('playing'); });
+  });
+})();
+</script>
+</body>
+</html>
